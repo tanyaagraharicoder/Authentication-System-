@@ -1,8 +1,12 @@
 //  main kam server ko create karnaur datavase ko connect karna 
 import app from "./src/app.js";
 
+import  connectDB  from "./src/config/database.js"
+
+connectDB();
 
 
-app.listen(30000 , ()=>{
+
+app.listen(3000 , ()=>{
     console.log("server is running on port 3000")
 })
